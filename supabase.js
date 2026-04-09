@@ -1,0 +1,4 @@
+const SUPABASE_URL = "https://obturyortndwnctruljg.supabase.com";
+const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9idHVyeW9ydG5kd25jdHJ1bGpnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU3MzY0MjcsImV4cCI6MjA5MTMxMjQyN30.jbwv7UJbmiV2_pePCcTrVX_gAszZdjARCkLbVM_B9eo";
+
+const supabase = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
