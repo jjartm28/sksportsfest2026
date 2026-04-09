@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Basketball</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-right">
+<button onclick="goTo('scoreboard.html')">Scoreboard</button>
+<button onclick="goTo('schedule.html')">Match Schedule</button>
+</div>
+
+<h2 class="center">Basketball Brackets</h2>
+
+<div class="columns">
+<div>
+<h3>Bracket A</h3>
+<ul id="a"></ul>
+<input id="teamA" placeholder="Team name">
+<button onclick="addTeam('a','teamA')">Add</button>
+</div>
+
+<div>
+<h3>Bracket B</h3>
+<ul id="b"></ul>
+<input id="teamB" placeholder="Team name">
+<button onclick="addTeam('b','teamB')">Add</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

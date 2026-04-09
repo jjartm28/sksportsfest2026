@@ -1,0 +1,51 @@
+
+body {
+background:black;
+color:white;
+font-family:sans-serif;
+text-align:center;
+}
+
+.center {
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.glow1 {
+color:#ff8d4f;
+text-shadow:0 0 10px #ff8d4f;
+}
+
+.glow2 {
+color:#1f9e9c;
+text-shadow:0 0 10px #1f9e9c;
+}
+
+button {
+padding:10px 20px;
+margin:10px;
+background:#1f9e9c;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+.grid {
+display:flex;
+gap:20px;
+}
+
+.columns {
+display:flex;
+justify-content:center;
+gap:50px;
+}
+
+.top-right {
+position:absolute;
+top:10px;
+right:10px;
+}
